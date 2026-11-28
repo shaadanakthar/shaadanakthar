@@ -1,18 +1,49 @@
-# 💫 About Me:
-I'm a third-year Artificial Intelligence and Machine Learning student at AJIET, interested in technology and how AI can solve real-world problems.<br><br>💻 I enjoy exploring new technologies, building practical projects, and strengthening my technical skills through hands-on experience.<br>🔭 Currently exploring AI-powered applications and web development.<br>🌱 Continuously learning about programming, artificial intelligence, and full-stack development.<br>👯 Open to collaborating on interesting projects, sharing ideas, and connecting with people who share similar interests.<br>💬 Always happy to discuss technology, AI/ML, web development, and new ideas.<br>⚡ I enjoy turning creative ideas into practical solutions and learning something new along the way.<br><br>### 🚀 Technologies & Interests<br><br>Programming · Artificial Intelligence & Machine Learning · Web Development · Git & GitHub
+<div align="center">
 
+<picture>
+  <source srcset="assets/hero.webp" type="image/webp">
+  <img src="assets/hero.gif" alt="Shaadan Akthar, AI/ML student and full-stack developer (@shaadanakthar). A slowly rotating golden 3D particle globe with orbital rings and network arcs. Tagline: practical AI, built with guardrails." width="100%">
+</picture>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/shaadannnnn) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shaadan-akthar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shaadanakthar@gmail.com) 
+<a href="https://github.com/shaadanakthar"><img src="assets/chip-github.svg" alt="GitHub: shaadanakthar" height="34"></a>
+<a href="https://linkedin.com/in/shaadan-akthar"><img src="assets/chip-linkedin.svg" alt="LinkedIn: shaadan-akthar" height="34"></a>
+<a href="https://instagram.com/shaadannnnn"><img src="assets/chip-instagram.svg" alt="Instagram: shaadannnnn" height="34"></a>
+<a href="mailto:shaadanakthar@gmail.com"><img src="assets/chip-email.svg" alt="Email: shaadanakthar@gmail.com" height="34"></a>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=shaadanakthar&theme=gotham&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=shaadanakthar&theme=gotham&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=shaadanakthar&theme=gotham&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<img src="assets/typing.svg" alt="Animated line cycling through: AI/ML student exploring applied machine learning; building full-stack apps with React, Node.js and MongoDB; experimenting with Generative AI and the Gemini API; securing AI browser agents against prompt injection." width="100%">
 
----
-[![](https://komarev.com/ghpvc/?username=shaadanakthar&icon=0&color=0)](https://visitcount.itsvg.in)
+<img src="assets/section-profile.svg" alt="01 / Profile" width="100%">
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</div>
+
+I'm a third-year **Artificial Intelligence & Machine Learning** student at **AJIET**, interested in how AI can solve real-world problems. I like turning ideas into practical software and learning by building.
+
+- **Currently exploring:** AI-powered applications, full-stack web development and the security of AI agents
+- **Always learning:** programming, AI/ML and modern web engineering
+- **Open to:** collaborating on interesting projects, and talking about AI/ML, web development and new ideas
+
+<div align="center">
+
+<img src="assets/section-terminal.svg" alt="02 / Terminal" width="100%">
+<img src="assets/terminal.svg" alt="Terminal output. Languages: Python, Java, C, JavaScript, HTML, CSS. Web: React, Node.js, Express, MongoDB, REST APIs. AI: machine learning, generative AI, Gemini API, OpenCV. Tools: Git, GitHub. Also used: C++, C#, Flask, TensorFlow, NumPy, Next.js, Tailwind, MySQL, Oracle, Vercel, Netlify. Status: third-year B.E. AI/ML at AJIET, open to collaborating." width="100%">
+
+<img src="assets/section-flagship.svg" alt="03 / Flagship" width="100%">
+<a href="https://github.com/shaadanakthar/FloodShieldops"><img src="assets/project-floodshield.svg" alt="FloodShield Ops, flagship project: an AI-assisted pre-flood operations dashboard for a city control room. Pipeline: Sense, Assess, Plan, Verify with a deterministic simulator (replan if needed), human Approve, Sandbox execution, Audit. The planner proposes, the simulator verifies, a human approves. Local replay demo on synthetic data. React + Vite frontend, Express orchestrator." width="100%"></a>
+
+<img src="assets/section-work.svg" alt="04 / Selected work" width="100%">
+<a href="https://github.com/shaadanakthar/GadgetHub"><img src="assets/project-gadgethub.svg" alt="GadgetHub: full-stack electronics e-commerce platform with product browsing, authentication, shopping cart and an admin dashboard with image uploads. React, Tailwind, Node.js, Express, MongoDB, REST API." width="100%"></a>
+<a href="https://github.com/shaadanakthar/portfolio"><img src="assets/project-portfolio.svg" alt="3D Portfolio: interactive developer portfolio built with Three.js, React Three Fiber, GSAP and Tailwind." width="100%"></a>
+<img src="assets/projects-more.svg" alt="More projects. BoundaryGuard: security layer for AI browser agents against indirect prompt injection. Code Mentor AI: AI-powered coding assistance with generative AI and the Gemini API. AI Attendance System: computer vision with OpenCV and InsightFace. PerformAI: machine learning for student performance." width="100%">
+
+<sub>Repositories: <a href="https://github.com/shaadanakthar/FloodShieldops">FloodShieldops</a> · <a href="https://github.com/shaadanakthar/GadgetHub">GadgetHub</a> · <a href="https://github.com/shaadanakthar/portfolio">portfolio</a></sub>
+
+<img src="assets/section-telemetry.svg" alt="05 / Live telemetry" width="100%">
+<img src="assets/generated/stats.svg" alt="GitHub statistics generated from the GitHub API: public repositories, stars, followers, contributions in the last 12 months and language breakdown." width="100%">
+<img src="assets/generated/terrain.svg" alt="Isometric activity terrain: one block per day over the last 53 weeks, block height proportional to contributions." width="100%">
+<img src="assets/generated/snake.svg" alt="Animated snake travelling the GitHub contribution graph." width="100%">
+
+<sub>Numbers are pulled from GitHub and regenerated daily by a GitHub Action. Nothing here is hand-typed.</sub>
+
+<img src="assets/footer.svg" alt="End of transmission. @shaadanakthar" width="100%">
+
+</div>

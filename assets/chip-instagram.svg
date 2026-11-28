@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="48" viewBox="0 0 180 48" role="img" aria-labelledby="t d" font-family="'JetBrains Mono','SF Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">
+<title id="t">INSTAGRAM link</title><desc id="d">Link to INSTAGRAM</desc>
+<defs><radialGradient id="pbg" cx="50%" cy="45%" r="75%"><stop offset="0" stop-color="#0B1020"/><stop offset="1" stop-color="#080B12"/></radialGradient><pattern id="pgrid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#C5CAD4" stroke-opacity=".05"/></pattern><linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#F1DFA6"/><stop offset="1" stop-color="#D6B45C"/></linearGradient></defs>
+<rect width="180" height="48" rx="3" fill="url(#pbg)"/><rect x="6.5" y="6.5" width="167" height="35" rx="3" fill="none" stroke="#1C2540"/><rect x="14" y="19" width="10" height="10" fill="#D6B45C"/><text x="36" y="30" font-size="15" fill="#F1DFA6" font-weight="700" letter-spacing="2.2" text-anchor="start" >INSTAGRAM</text>
+</svg>
