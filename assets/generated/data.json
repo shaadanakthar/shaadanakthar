@@ -2,8 +2,8 @@
  "user": "shaadanakthar",
  "updated": "2026-11-28",
  "sources": {
-  "profile": "GitHub public pages (API unavailable)",
-  "calendar": "GitHub public contribution graph"
+  "profile": "GitHub REST API",
+  "calendar": "GitHub GraphQL API"
  },
  "followers": 0,
  "repos": 4,
@@ -11,14 +11,30 @@
  "languages": [
   [
    "JavaScript",
-   3
+   561901
+  ],
+  [
+   "Python",
+   86448
+  ],
+  [
+   "CSS",
+   30116
+  ],
+  [
+   "HTML",
+   5094
+  ],
+  [
+   "Dockerfile",
+   750
   ]
  ],
- "lang_mode": "primary",
+ "lang_mode": "bytes",
  "repo_names": [
   "FloodShieldops",
-  "portfolio",
   "GadgetHub",
+  "portfolio",
   "shaadanakthar"
  ],
  "days": [
