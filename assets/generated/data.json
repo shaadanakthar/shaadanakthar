@@ -1,6 +1,6 @@
 {
  "user": "shaadanakthar",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "sources": {
   "profile": "GitHub REST API",
   "calendar": "GitHub GraphQL API"
@@ -10,20 +10,20 @@
  "stars": 5,
  "languages": [
   [
+   "Python",
+   604080
+  ],
+  [
    "JavaScript",
    562176
   ],
   [
-   "Python",
-   357263
-  ],
-  [
    "TypeScript",
-   281819
+   502868
   ],
   [
    "CSS",
-   31168
+   34901
   ],
   [
    "HTML",
@@ -1501,6 +1501,10 @@
   ],
   [
    "2026-12-13",
+   0
+  ],
+  [
+   "2026-12-14",
    0
   ]
  ],
